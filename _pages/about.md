@@ -23,7 +23,7 @@ My work usually falls into three connected directions:
 * **Efficient model adaptation.** I work on ways to steer, update, and unlearn knowledge in large models without expensive full retraining.
 * **Safety, reliability, and trust.** I build benchmarks and methods for hallucination detection, confidence calibration, jailbreak analysis, privacy auditing, and safer deployment.
 
-I have published in venues including NeurIPS, ICCV, ACL, EMNLP, NAACL, AAAI, IJCAI, ICSE, ICLR, ICML, and CVPR. You can find the full list on my [Publications](/publications/) page and on [Google Scholar](https://scholar.google.com/citations?hl=en&user=eMC-gQUAAAAJ).
+I have published in venues including ACL, EMNLP, NAACL, AAAI, ICCV, NeurIPS, ICML, ICLR, CVPR, ICSE, and IJCAI. The full list is available on my [Publications](/publications/) page and on [Google Scholar](https://scholar.google.com/citations?hl=en&user=eMC-gQUAAAAJ).
 
 ## Students
 
@@ -33,16 +33,28 @@ I am happy to hear from motivated students and collaborators who are interested 
 
 ## News
 
-* **2026:** CoQuIR was accepted to ACL 2026 as an oral paper.
-* **2026:** CodeMMR was accepted to CVPR 2026.
-* **2026:** Knowledge Externalization was accepted to ICLR 2026.
-* **2026:** LLM4JMH was accepted to ICSE 2026, and LongSpeech was accepted to ICASSP 2026.
-* **2025:** SAUCE was accepted to ICCV 2025.
-* **2025:** Five papers were accepted to ACL 2025, including one oral paper.
-* **2024:** PrivAuditor and CVQA were accepted to NeurIPS 2024 Datasets and Benchmarks.
+* **2026:** 3 papers were accepted to ACL 2026: "CoQuIR: A Comprehensive Benchmark for Code Quality-aware Information Retrieval", "Is Human-like Text Liked by Humans? Multilingual Human Detection and Preference against AI", and "SGPVT: Self-generated Proximal Visual Tokens for Mitigating Proximal Collateral Damage in MLLM Unlearning".
+* **2026:** 1 paper each was accepted to CVPR 2026 ("CodeMMR: Bridging Natural Language, Code, and Image for Unified Retrieval"), ICML 2026 ("Spurious Rewards Paradox: Mechanistically Understanding How RLVR Activates Memorization Shortcuts in LLMs"), ICLR 2026 ("Knowledge Externalization: Reversible Unlearning and Modular Retrieval in Multimodal LLMs"), ICSE 2026 ("LLM4JMH: Studying the Use of LLMs for Generating Java Performance Microbenchmarks"), and ICASSP 2026 ("LongSpeech: A Scalable Benchmark for Transcription, Translation and Understanding in Long Speech").
+* **2026:** "Not All Secrets Are Equal: Type-Aware Unlearning for Language Model Secret Removal" was accepted to ECML 2026. Congratulations to Hoda!
+* **2025:** 5 papers were accepted to ACL 2025: "VSCBench: Bridging the Gap in Vision-Language Model Safety Calibration", "Con Instruction: Universal Jailbreaking of Multimodal LLMs via Non-textual Modalities", "HD-NDEs: Neural Differential Equations for Hallucination Detection in LLMs", "Shaping the Safety Boundaries: Understanding and Defending against Jailbreaks in LLMs", and "Marco-Bench-MIF: On Multilingual Instruction-Following Capability of Large Language Models".
+* **2025:** 1 paper was accepted to AAAI 2025: "Internal Activation Revision: Safeguarding Vision-Language Models without Parameter Update".
+* **2025:** 1 paper was accepted to ICCV 2025: "SAUCE: Selective Concept Unlearning in Vision-Language Models with Sparse Autoencoders".
 
 ## Service
 
-I serve as an Area Chair for ACL Rolling Review and as an Associate Editor for the Journal of Cloud Computing and The Knowledge Engineering Review. I also regularly review for major AI, NLP, machine learning, software engineering, and security venues.
+* **Workshop and conference organization**
+  * Workshop Chair, International Conference on Blockchain Research and Applications (2026, Palermo, Italy)
+  * Organiser, FinMMEval Lab 2026: Multilingual and Multimodal Evaluation of Financial AI Systems (2026, Jena, Germany)
+  * Organiser, NeurIPS Workshop on Embodied and Safe-Assured Robotic Systems (2025, Mexico City, Mexico)
+  * Organiser, COLING Workshop on Machine-Generated Content Detection (2025, Abu Dhabi, UAE)
 
-I help organize research events around safe and embodied AI systems, machine-generated content detection, financial AI evaluation, and blockchain research applications.
+* **Editorial roles**
+  * Area Chair, ACL ARR (2024-present)
+  * Associate Editor, Journal of Cloud Computing, Advances, Systems and Applications (2024-present)
+  * Associate Editor, Knowledge Engineering Review (2024-present)
+  * Youth Editorial Board, Blockchain: Research and Applications (2025-present)
+
+* **Reviewing**
+  * Grant Expert Reviewer, National Science Centre (NCN), Poland
+  * Conference PC / reviewer: NeurIPS, ACL, ICLR, CVPR, ICCV, AAAI, ECCV, ECML
+  * Journal reviewer: Nature Communications, ACM TOSEM, IEEE TSE, IEEE TNNLS, JMLR, IEEE TBD, IEEE TOIS, IEEE TII
