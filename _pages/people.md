@@ -7,8 +7,10 @@ author_profile: true
 
 ## PhD Students
 
-*   **Hoda Fakhar** [[Link](https://liu.se/en/employee/hodfa71)]
-*   **Marcus Lång** [[Link](https://liu.se/medarbetare/marla48)]
+*   **Jingwei Mao** (RESIST) [[Link](https://liu.se/en/employee/jinma63)]
+*   **Dennis Malmgren** (WASP) [[Link](https://liu.se/en/employee/denma43)]
+*   **Hoda Fakhar** (TrustLLM) [[Link](https://liu.se/en/employee/hodfa71)]
+*   **Marcus L&aring;ng** (TrustLLM) [[Link](https://liu.se/en/employee/marla48)]
 
 ## Master Thesis Students
 
@@ -22,5 +24,5 @@ author_profile: true
 ## Alumni
 
 *   **Hanif Tadjik** (Microsoft)
-*   **Asahi Cantú Moreno** (Laerdal Global Health)
+*   **Asahi Cant&uacute; Moreno** (Laerdal Global Health)
 *   **Ali Akbar Rehman** (Lyse)

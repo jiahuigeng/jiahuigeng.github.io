@@ -12,7 +12,7 @@ site_theme               : "air" # Currently available options are "default", "a
 title                    : "Jiahui Geng"
 title_separator          : "-"
 name                     : &name "Jiahui Geng"
-description              : &description "Postdoctoral Researcher at MBZUAI | Incoming Assistant Professor at Linköping University"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Assistant Professor at Linkoping University. Research on trustworthy, efficient, and agentic AI."   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://jiahuigeng.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -24,13 +24,14 @@ repository               : "jiahuigeng/jiahuigeng.github.io"
 author:
   # Biographic information
   avatar           : "selfie.jpg"
-  name             : "Jiahui Geng (耿佳辉)"
+  name             : "Jiahui Geng"
   pronouns         : # example: "she/her"  
-  bio              : "Postdoctoral Researcher at MBZUAI. Incoming Assistant Professor at Linköping University. Research on AI safety, trustworthiness, and alignment."
-  location         : "Abu Dhabi, UAE"
-  employer         : "Mohamed bin Zayed University of Artificial Intelligence"
+  bio              : "Assistant Professor at Link&ouml;ping University. Research on trustworthy, efficient, and agentic AI."
+  location         : "Link&ouml;ping, Sweden"
+  employer         : "Link&ouml;ping University"
   uri              : # URL
-  email            : "jangandalf365@gmail.com" 
+  email            :
+  email_display    : "jiahui.geng-at-liu.se"
 
   # Academic websites
   academia         : # URL
@@ -38,7 +39,7 @@ author:
   googlescholar    : "https://scholar.google.com/citations?hl=en&user=eMC-gQUAAAAJ"
   inspire-hep      : # URL
   impactstory      : # URL
-  orcid            : "https://orcid.org/您的ORCID-ID"
+  orcid            : # URL
   semantic         : # URL
   pubmed           : # URL
   researchgate     : # URL
@@ -63,7 +64,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : "佳辉-耿-730961100"
+  linkedin         : # Username
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
@@ -148,7 +149,7 @@ og_description           :  # Social media default site image description
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
   type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
+  name             : "Jiahui Geng"
   links: # An array of links to social media profiles
 
 

@@ -18,7 +18,6 @@ Education
   * Academic Visits:
     * Sept 2022 – Oct 2022: Prof. Hans-Arno Jacobsen, Technical University of Munich, Germany
     * May 2022 – July 2022: Prof. Rafael Molina, University of Granada, Spain
-    * May 2021 – July 2021: Prof. Zhiming Zhao, University of Amsterdam, Netherlands
 
 * RWTH Aachen University — M.S. in Computer Science, Aachen, Germany
   * September 2015 – October 2018
