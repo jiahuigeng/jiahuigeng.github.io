@@ -65,9 +65,12 @@
   authors: "Y. Wang, R. Xing, J. Mansurov, et al. (incl. J. Geng)"
   topic: language
   arxiv: "2502.11614"
+  doi: "10.18653/v1/2026.acl-long.639"
 - year: 2026
   venue: ACL 2026
-  title: "SGPVT: Self-generated Proximal Visual Tokens for Mitigating Proximal Collateral Damage in MLLM Unlearning"
+  title: "SGPVT: Self-Generated Proximal Visual Tokens for Mitigating Proximal Collateral Damage in MLLM Unlearning"
+  authors: "J. Li, Z. Zhang, J. Geng, S. Bi, C. Zhang, F. Liu, G. Qi"
+  doi: "10.18653/v1/2026.acl-long.442"
   topic: safety
 - year: 2026
   venue: CVPR 2026
