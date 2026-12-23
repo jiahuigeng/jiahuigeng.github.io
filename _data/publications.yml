@@ -159,6 +159,14 @@
 
 - year: 2024
   venue: NeurIPS 2024
+  title: "CVQA: Culturally-diverse Multilingual Visual Question Answering Benchmark"
+  authors: "D. Romero, C. Lyu, H. A. Wibowo, et al. (incl. J. Geng)"
+  note: Datasets and Benchmarks Track
+  award: Oral presentation
+  topic: language
+  arxiv: "2406.05967"
+- year: 2024
+  venue: NeurIPS 2024
   title: "PrivAuditor: Benchmarking Data Protection Vulnerabilities in LLM Adaptation Techniques"
   doi: "10.52202/079017-0308"
   authors: "D. Zhu, D. Chen, X. Wu, J. Geng, Z. Li, J. Grossklags, L. Ma"
