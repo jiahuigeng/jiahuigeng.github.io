@@ -1,0 +1,13 @@
+<li class="row pub" data-topic="{{ include.p.topic }}">
+  <span class="when">{{ include.p.venue }}</span>
+  <div>
+    <h3 class="pub-title">{{ include.p.title }}</h3>
+    {% if include.p.authors %}<p class="authors">{{ include.p.authors | replace: "J. Geng", "<strong>J. Geng</strong>" }}</p>{% endif %}
+    {% if include.p.note or include.p.award or include.p.arxiv or include.p.doi %}<p class="meta">
+      {% if include.p.award %}<span class="award">{{ include.p.award }}</span>{% endif %}
+      {% if include.p.note %}<span>{{ include.p.note }}</span>{% endif %}
+      {% if include.p.arxiv %}<a href="https://arxiv.org/abs/{{ include.p.arxiv }}" aria-label="arXiv: {{ include.p.title | escape }}">arXiv</a>{% endif %}
+      {% if include.p.doi %}<a href="https://doi.org/{{ include.p.doi }}" aria-label="DOI: {{ include.p.title | escape }}">DOI</a>{% endif %}
+    </p>{% endif %}
+  </div>
+</li>

@@ -12,7 +12,7 @@ site_theme               : "air" # Currently available options are "default", "a
 title                    : "Jiahui Geng"
 title_separator          : "-"
 name                     : &name "Jiahui Geng"
-description              : &description "Assistant Professor at Linkoping University. Research on trustworthy, efficient, and agentic AI."   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Jiahui Geng is an Assistant Professor at Linköping University working on AI alignment, AI auditing, agentic AI, and embodied AI safety."   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://jiahuigeng.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -166,6 +166,40 @@ include:
   - _pages
   - files
 exclude:
+  # Unused demo content that ships with the academicpages template
+  - _posts
+  - _portfolio
+  - _talks
+  - _teaching
+  - _publications
+  - files/bibtex1.bib
+  - files/paper1.pdf
+  - files/paper2.pdf
+  - files/paper3.pdf
+  - files/slides1.pdf
+  - files/slides2.pdf
+  - files/slides3.pdf
+  - _pages/archive-layout-with-content.md
+  - _pages/category-archive.html
+  - _pages/collection-archive.html
+  - _pages/cv-json.md
+  - _pages/markdown.md
+  - _pages/non-menu-page.md
+  - _pages/page-archive.html
+  - _pages/portfolio.html
+  - _pages/sitemap.md
+  - _pages/tag-archive.html
+  - _pages/talkmap.html
+  - _pages/terms.md
+  - _pages/year-archive.html
+  - markdown_generator
+  - talkmap
+  - talkmap.py
+  - talkmap.ipynb
+  - CONTRIBUTING.md
+  - README.md
+  - docker-compose.yaml
+  - _config_docker.yml
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache

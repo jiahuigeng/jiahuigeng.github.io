@@ -1,0 +1,218 @@
+# One entry per paper, newest first. The Publications page and the
+# "Selected publications" list on the homepage are all generated from this file.
+#   topic:    safety | factuality | code | language
+#   selected: true shows the paper on the homepage
+#   note:     track or presentation type     award: highlighted in red
+
+- year: 2027
+  venue: AAAI 2027
+  title: "SkillRouting4EL: State-Aware Skill Routing for Runtime Entity Linking"
+  authors: "J. Liu, L. Zhang, J. Geng, S. Zhai, G. Qi"
+  topic: code
+- year: 2027
+  venue: AAAI 2027
+  title: "SAE-VSN: Retrieval-Aware Sparse Features for Frozen Multimodal Retrievers"
+  authors: "S. Zhang, X. Xie, J. Geng, F. Cai, Y. Tian, F. Zhou"
+  topic: code
+
+- year: 2026
+  venue: NeurIPS 2026
+  title: "Geometric Instability of Hidden-State Trajectories Predicts Reasoning Failures in Large Language Models"
+  authors: "H. Fakharzadehjahromy, A. Bueff, F. Heintz, M. Tiger, Q. Li, J. Li, J. Geng"
+  topic: factuality
+  selected: true
+- year: 2026
+  venue: IEEE TMM 2026
+  title: "Beyond Explicit Alignment: A Benchmark and Mitigation Study of Implicit Safety in MLLMs"
+  authors: "D. Jiang, J. Geng, X. Zhu, Q. Li, Q. Gui, F. Karray, C. Chen"
+  topic: safety
+- year: 2026
+  venue: AACL 2026
+  title: "Crayotter: Traceable Multi-Agent Workflows for Long-Form Video Editing"
+  authors: "L. Yan, Y. Zhang, X. Xu, et al. (incl. J. Geng)"
+  topic: code
+  arxiv: "2606.07636"
+- year: 2026
+  venue: EMNLP 2026
+  title: "M4FC: a Multimodal, Multilingual, Multicultural, Multitask Real-World Fact-Checking Dataset"
+  authors: "J. Geng, J. Tonglet, I. Gurevych"
+  note: Findings
+  topic: factuality
+  arxiv: "2510.23508"
+- year: 2026
+  venue: ECML PKDD 2026
+  title: "Not All Secrets Are Equal: Type-Aware Unlearning for Language Model Secret Removal"
+  doi: "10.1007/978-3-032-37673-2_15"
+  authors: "H. Fakharzadehjahromy, A. Sow, A. Bueff, F. Heintz, J. Geng, M. Tiger"
+  topic: safety
+- year: 2026
+  venue: ICML 2026
+  title: "Spurious Rewards Paradox: Mechanistically Understanding How RLVR Activates Memorization Shortcuts in LLMs"
+  authors: "L. Yan, R. Li, G. Chen, Q. Li, J. Geng, W. Li, L. Wang, C. Lyu"
+  topic: factuality
+  arxiv: "2601.11061"
+- year: 2026
+  venue: ACL 2026
+  title: "CoQuIR: A Comprehensive Benchmark for Code Quality-Aware Information Retrieval"
+  authors: "J. Geng, F. Cai, S. Cui, Q. Li, L. Chen, C. Lyu, H. Li, D. Zhu, W. Pretschner, H. Koeppl, F. Karray"
+  award: Best Paper Candidate and SAC Highlight Award
+  topic: code
+  arxiv: "2506.11066"
+  selected: true
+- year: 2026
+  venue: ACL 2026
+  title: "Is Human-Like Text Liked by Humans? Multilingual Human Detection and Preference Against AI"
+  authors: "Y. Wang, R. Xing, J. Mansurov, et al. (incl. J. Geng)"
+  topic: language
+  arxiv: "2502.11614"
+- year: 2026
+  venue: ACL 2026
+  title: "SGPVT: Self-generated Proximal Visual Tokens for Mitigating Proximal Collateral Damage in MLLM Unlearning"
+  topic: safety
+- year: 2026
+  venue: CVPR 2026
+  title: "CodeMMR: Bridging Natural Language, Code, and Image for Unified Retrieval"
+  authors: "J. Geng, Q. Li, F. Cai, F. Karray"
+  topic: code
+  arxiv: "2604.15663"
+  selected: true
+- year: 2026
+  venue: ICSE 2026
+  title: "LLM4JMH: Studying the Use of LLMs for Generating Java Performance Microbenchmarks"
+  doi: "10.1145/3744916.3787777"
+  authors: "Z. Chen, D. Zhu, K. Yao, et al. (incl. J. Geng)"
+  topic: code
+- year: 2026
+  venue: ICLR 2026
+  title: "Knowledge Externalization: Reversible Unlearning and Modular Retrieval in Multimodal Large Language Models"
+  authors: "J. Li, Z. You, R. Shen, et al. (incl. J. Geng)"
+  topic: safety
+- year: 2026
+  venue: ICASSP 2026
+  title: "LongSpeech: A Scalable Benchmark for Transcription, Translation and Understanding in Long Speech"
+  authors: "F. Yang, X. Ni, R. Yang, J. Geng, Q. Li, C. Lyu, Y. Du, L. Wang, W. Luo, K. Zhang"
+  topic: language
+  arxiv: "2601.13539"
+- year: 2026
+  venue: IEEE TIFS 2026
+  title: "Forgotten Horizons in Concept Erasure: Safeguarding Close-Proximity Concepts in Text-to-Image Models"
+  doi: "10.1109/tifs.2026.3714133"
+  authors: "J. Li, Y. Liu, R. Yu, et al. (incl. J. Geng)"
+  topic: safety
+
+- year: 2025
+  venue: ICCV 2025
+  title: "SAUCE: Selective Concept Unlearning in Vision-Language Models with Sparse Autoencoders"
+  authors: "J. Geng, Q. Li"
+  topic: safety
+  arxiv: "2503.14530"
+  doi: "10.1109/iccv51701.2025.00290"
+  selected: true
+- year: 2025
+  venue: ACL 2025
+  title: "Con Instruction: Universal Jailbreaking of Multimodal Large Language Models via Non-Textual Modalities"
+  authors: "J. Geng, T. T. Tran, P. Nakov, I. Gurevych"
+  award: Oral presentation (top 2.4%)
+  topic: safety
+  arxiv: "2506.00548"
+  selected: true
+- year: 2025
+  venue: ACL 2025
+  title: "Shaping the Safety Boundaries: Understanding and Defending Against Jailbreaks in Large Language Models"
+  authors: "L. Gao, J. Geng, X. Zhang, P. Nakov, X. Chen"
+  topic: safety
+  arxiv: "2412.17034"
+- year: 2025
+  venue: ACL 2025
+  title: "HD-NDEs: Neural Differential Equations for Hallucination Detection in LLMs"
+  authors: "Q. Li, J. Geng, Z. Chen, D. Zhu, Y. Wang, C. Ma, C. Lyu, F. Karray"
+  topic: factuality
+  arxiv: "2506.00088"
+- year: 2025
+  venue: ACL 2025
+  title: "VSCBench: Bridging the Gap in Vision-Language Model Safety Calibration"
+  authors: "J. Geng, Q. Li, Z. Chen, Y. Wang, D. Zhu, Z. Xie, C. Lyu, X. Chen, P. Nakov, F. Karray"
+  note: Findings
+  topic: safety
+  arxiv: "2505.20362"
+- year: 2025
+  venue: ACL 2025
+  title: "Marco-Bench-MIF: On Multilingual Instruction-Following Capability of Large Language Models"
+  doi: "10.18653/v1/2025.acl-long.1172"
+  authors: "B. Zeng, C. Lyu, S. Liu, et al. (incl. J. Geng)"
+  topic: language
+- year: 2025
+  venue: EMNLP 2025
+  title: "CaMMT: Benchmarking Culturally Aware Multimodal Machine Translation"
+  doi: "10.18653/v1/2025.findings-emnlp.1220"
+  authors: "E. Villa-Cueva, S. Bolatzhanova, D. Turmakhan, et al. (incl. J. Geng)"
+  note: Findings
+  topic: language
+- year: 2025
+  venue: AAAI 2025
+  title: "Internal Activation Revision: Safeguarding Vision Language Models Without Parameter Update"
+  authors: "Q. Li*, J. Geng*, D. Zhu, Z. Chen, K. Song, L. Ma, F. Karray"
+  award: Oral presentation (top 4.6%)
+  topic: safety
+  arxiv: "2501.16378"
+  doi: "10.1609/aaai.v39i26.34954"
+
+- year: 2024
+  venue: NeurIPS 2024
+  title: "PrivAuditor: Benchmarking Data Protection Vulnerabilities in LLM Adaptation Techniques"
+  doi: "10.52202/079017-0308"
+  authors: "D. Zhu, D. Chen, X. Wu, J. Geng, Z. Li, J. Grossklags, L. Ma"
+  note: Datasets and Benchmarks Track
+  award: Spotlight
+  topic: safety
+- year: 2024
+  venue: EMNLP 2024
+  title: "Reference-free Hallucination Detection for Large Vision-Language Models"
+  authors: "Q. Li*, J. Geng*, C. Lyu, D. Zhu, M. Panov, F. Karray"
+  note: Findings
+  topic: factuality
+  arxiv: "2408.05767"
+- year: 2024
+  venue: EMNLP 2024
+  title: "OpenFactCheck: A Unified Framework for Factuality Evaluation of LLMs"
+  authors: "H. Iqbal, Y. Wang, M. Wang, G. Georgiev, J. Geng, I. Gurevych, P. Nakov"
+  note: System Demonstrations
+  topic: factuality
+  arxiv: "2408.11832"
+- year: 2024
+  venue: EMNLP 2024
+  title: "Factcheck-Bench: Fine-Grained Evaluation Benchmark for Automatic Fact-checkers"
+  authors: "Y. Wang, R. G. Reddy, Z. M. Mujahid, et al. (incl. J. Geng)"
+  note: Findings
+  topic: factuality
+  arxiv: "2311.09000"
+- year: 2024
+  venue: NAACL 2024
+  title: "A Survey of Confidence Estimation and Calibration in Large Language Models"
+  authors: "J. Geng, F. Cai, Y. Wang, H. Koeppl, P. Nakov, I. Gurevych"
+  topic: factuality
+  arxiv: "2311.08298"
+  selected: true
+
+- year: 2023
+  venue: IJCAI 2023
+  title: "A Survey on Dataset Distillation: Approaches, Applications and Future Directions"
+  doi: "10.24963/ijcai.2023/741"
+  authors: "J. Geng, Z. Chen, Y. Wang, H. Woisetschlaeger, S. Schimmler, R. Mayer, Z. Zhao, C. Rong"
+  note: Survey Track
+  topic: language
+  arxiv: "2305.01975"
+- year: 2023
+  venue: IEEE TBD 2023
+  title: "Improved Gradient Inversion Attacks and Defenses in Federated Learning"
+  doi: "10.1109/tbdata.2023.3239116"
+  authors: "J. Geng, Y. Mou, Q. Li, F. Li, O. Beyan, S. Decker, C. Rong"
+  topic: safety
+
+- year: 2018
+  venue: EMNLP 2018
+  title: "Improving Unsupervised Word-by-Word Translation with Language Model and Denoising Autoencoder"
+  doi: "10.18653/v1/d18-1101"
+  authors: "Y. Kim, J. Geng, H. Ney"
+  topic: language
+  arxiv: "1901.01590"

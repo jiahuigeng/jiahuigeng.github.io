@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% if page.url == "/" %}{% assign t = "Jiahui Geng | Linköping University" %}{% else %}{% assign t = page.title | append: " | Jiahui Geng" %}{% endif %}
+<title>{{ t }}</title>
+<meta name="description" content="{{ page.description | default: site.description | escape }}">
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ t }}">
+<meta property="og:description" content="{{ page.description | default: site.description | escape }}">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+<meta property="og:image" content="{{ site.url }}/images/portrait.jpg">
+<script>try{var s=localStorage.getItem("theme");if(s==="dark"||s==="light")document.documentElement.dataset.theme=s}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&amp;family=Schibsted+Grotesk:wght@400..700&amp;display=swap">
+<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-180x180.png">
+</head>
+<body{% if page.url == "/" %} class="home"{% endif %}>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/"{% if page.url == "/" %} aria-current="page"{% endif %}>Jiahui Geng</a>
+    <nav aria-label="Main">
+      {% for l in site.data.navigation.main %}<a href="{{ l.url }}"{% if page.url == l.url %} aria-current="page"{% endif %}>{{ l.title }}</a>
+      {% endfor %}
+    </nav>
+    <button id="theme" type="button" aria-label="Switch between light and dark theme"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.75"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button>
+  </div>
+</header>
+<main id="main">
+{% unless page.url == "/" %}<div class="wrap page-head"><h1>{{ page.title }}</h1>{% if page.lead %}<p>{{ page.lead }}</p>{% endif %}</div>{% endunless %}
+{{ content }}
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>Jiahui Geng, Department of Computer and Information Science, Linköping University, 581 83 Linköping, Sweden</p>
+    <p>Updated {{ site.time | date: "%B %Y" }}</p>
+  </div>
+</footer>
+<script src="/assets/js/site.js" defer></script>
+</body>
+</html>

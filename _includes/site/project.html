@@ -1,0 +1,7 @@
+<li class="row">
+  <span class="when">{{ include.p.when }}</span>
+  <div>
+    <h3>{% if include.p.url %}<a href="{{ include.p.url }}">{{ include.p.title }}</a>{% else %}{{ include.p.title }}{% endif %}</h3>
+    <p>{{ include.p.role }}, {{ include.p.funder }}.{% if include.p.text %} {{ include.p.text }}{% endif %}</p>
+  </div>
+</li>

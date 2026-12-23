@@ -1,60 +1,106 @@
 ---
+layout: site
 permalink: /
-title: "About Me"
-author_profile: true
+title: "Home"
 redirect_from:
   - /about/
   - /about.html
+  - /cv/
+  - /resume
 ---
+<section class="hero">
+<canvas id="neurons" aria-hidden="true"></canvas>
+<div class="wrap">
+<div class="hero-text">
+<h1>Jiahui Geng</h1>
+<p class="role">Assistant Professor, Linköping University, Sweden<br>Guest Researcher, University of Amsterdam</p>
+<p class="pitch">My research concerns trustworthy and autonomous AI systems. I focus on AI alignment and interpretability, AI auditing, agentic AI, and embodied AI safety. The main application areas are software engineering and cybersecurity.</p>
+<p class="links"><span>jiahui.geng-at-liu.se</span> <a href="https://scholar.google.com/citations?hl=en&amp;user=eMC-gQUAAAAJ">Google Scholar</a> <a href="https://github.com/jiahuigeng">GitHub</a></p>
+</div>
+<img src="/images/portrait.jpg" width="480" height="600" alt="Jiahui Geng standing by a pond in front of palm trees">
+</div>
+</section>
 
-Hi, I am Jiahui Geng, an Assistant Professor in the AIICS division at [Link&ouml;ping University](https://liu.se/en), Sweden. I received my Ph.D. in Computer Science from the University of Stavanger as a Marie Sklodowska-Curie doctoral fellow, advised by [Prof. Chunming Rong](https://www.uis.no/en/profile/chunming-rong) and [Prof. Martin Gilje Jaatun](https://www.sintef.no/en/all-employees/employee/martin.g.jaatun/). Before joining LiU, I worked at [MBZUAI](https://mbzuai.ac.ae/) with [Prof. Fakhri Karray](https://mbzuai.ac.ae/study/faculty/professor-fakhreddine-fakhri-karray/), [Prof. Iryna Gurevych](https://www.informatik.tu-darmstadt.de/ukp/ukp_home/head_ukp/index.en.jsp), and [Prof. Preslav Nakov](https://mbzuai.ac.ae/study/faculty/preslav-nakov/). I received my M.Sc. from RWTH Aachen University and my B.Sc. from Southeast University.
+<section class="wrap sec">
+<h2>About</h2>
+<div class="prose">
+<p>I am an Assistant Professor in the Department of Computer and Information Science at <a href="https://liu.se/en">Linköping University</a>. I am a member of the <a href="https://srg.gitlab-pages.liu.se/">ReaL Lab</a>, led by <a href="https://liu.se/en/employee/frehe08">Fredrik Heintz</a>. My Vinnova project on secure and resource-efficient multimodal AI models is a collaboration with <a href="https://liu.se/en/employee/matti23">Mattias Tiger</a>. Since October 2026, I have also been a guest researcher in the Multiscale Networked Systems group at the University of Amsterdam. There I collaborate with <a href="https://www.uva.nl/en/profile/z.zhao">Zhiming Zhao</a>. I also collaborate closely with <a href="https://cs.seu.edu.cn/gqi/main.htm">Guilin Qi</a> at Southeast University and <a href="https://zhoufeng6288.github.io/">Feng Zhou</a> at Renmin University of China.</p>
+<p>From 2023 to 2025, I was a postdoctoral researcher at <a href="https://mbzuai.ac.ae/">MBZUAI</a>. My advisors were <a href="https://mbzuai.ac.ae/study/faculty/professor-fakhreddine-fakhri-karray/">Fakhri Karray</a>, <a href="https://www.informatik.tu-darmstadt.de/ukp/ukp_home/head_ukp/index.en.jsp">Iryna Gurevych</a>, and <a href="https://mbzuai.ac.ae/study/faculty/preslav-nakov/">Preslav Nakov</a>. I received my Ph.D. from the University of Stavanger as a Marie Skłodowska-Curie doctoral fellow. My doctoral advisors were <a href="https://www.uis.no/en/profile/rong-chunming">Chunming Rong</a> and <a href="https://www.sintef.no/en/all-employees/employee/martin.g.jaatun/">Martin Gilje Jaatun</a>.</p>
+<p>I hold an M.Sc. from RWTH Aachen University and a B.Sc. from Southeast University. Before my Ph.D., I worked on neural machine translation as a Senior NLP Engineer at Trip.com Group.</p>
+</div>
+</section>
 
-I work on AI systems that are useful in the real world and still safe to trust. My recent research focuses on large language models, multimodal models, and AI agents: how they reason, how they fail, how to adapt them efficiently, and how to make them more reliable before they are deployed.
+<section class="wrap sec">
+<h2>Research</h2>
+<div class="themes">
+<div><h3>AI alignment and interpretability</h3><p>I analyze the internal representations of large language and vision-language models to explain and predict their failures. Based on these analyses, I develop methods for uncertainty quantification, safety alignment, and machine unlearning. I also study adversarial attacks that expose the limits of current alignment methods.</p></div>
+<div><h3>AI auditing and oversight</h3><p>I develop benchmarks and methods to audit the behavior of AI models. PrivAuditor evaluates data protection risks in adapted language models, and VSCBench evaluates the safety calibration of vision-language models. I also study the oversight of autonomous agents.</p></div>
+<div><h3>Agentic AI for software engineering and cybersecurity</h3><p>I study retrieval-augmented and multi-agent systems that generate, test, and evaluate software. I am interested in agents that operate in security-critical settings. In the RESIST project, I work on the security and resilience of future AI systems.</p></div>
+<div><h3>Multimodal and embodied AI safety</h3><p>I study the safety of models that combine language, vision, and physical action. This work also covers multimodal fact-checking across languages and cultures. I co-organized the E-SARS workshop on embodied and safe-assured robotic systems at NeurIPS 2025.</p></div>
+</div>
+</section>
 
-My current research is mainly supported by [TrustLLM](https://liu.se/en/research/trustllm). I also actively contribute to [ReaL Lab](https://srg.gitlab-pages.liu.se/) projects including [RESIST](https://liu.se/en/research/resist), on cyber-resilient trustworthy AI systems, and [CHASS](https://liu.se/en/research/chass), on heterogeneous adaptive swarm systems.
+<section class="wrap sec">
+<h2>News</h2>
+<ul class="rows">
+<li class="row"><span class="when">Dec 2026</span><p>I gave an invited talk on interpreting and safeguarding AI systems at New York University Abu Dhabi.</p></li>
+<li class="row"><span class="when">AAAI 2027</span><p>Two papers on entity linking and multimodal retrieval were accepted to AAAI 2027.</p></li>
+<li class="row"><span class="when">AAAI 2027</span><p>I am Workshop Chair of <a href="https://frontier-ir-workshop.github.io/">FrontierIR</a>, which takes place at AAAI-27 in Montréal.</p></li>
+<li class="row"><span class="when">Nov 2026</span><p>Our Vinnova project on secure and resource-efficient multimodal AI models started, with me as principal investigator.</p></li>
+<li class="row"><span class="when">NeurIPS 2026</span><p>Our paper on predicting reasoning failures from hidden-state trajectories was accepted. Congratulations to Hoda!</p></li>
+<li class="row"><span class="when">ACL 2026</span><p><a href="https://arxiv.org/abs/2506.11066">CoQuIR</a> was a <span class="award">Best Paper Candidate</span> and received a <span class="award">SAC Highlight Award</span>.</p></li>
+</ul>
+</section>
 
-You can reach me at **jiahui.geng-at-liu.se**.
+<section class="wrap sec">
+<h2>Selected publications</h2>
+<div>
+<ul class="rows">
+{% for p in site.data.publications %}{% if p.selected %}{% include site/pub.html p=p %}{% endif %}{% endfor %}
+</ul>
+<p class="more"><a href="/publications/">All publications</a></p>
+</div>
+</section>
 
-## Research
+<section class="wrap sec">
+<h2>Projects</h2>
+<ul class="rows">
+{% for p in site.data.projects %}{% include site/project.html p=p %}{% endfor %}
+</ul>
+</section>
 
-My work usually falls into three connected directions:
+<section class="wrap sec">
+<h2>Service</h2>
+<div class="groups">
+<h3>Conference organization</h3>
+<ul class="rows tight">
+<li class="row"><span class="when">2027</span><p>Workshop Chair, <a href="https://frontier-ir-workshop.github.io/">FrontierIR</a> at AAAI-27</p></li>
+<li class="row"><span class="when">2027</span><p>Conference Workshop Chair, <a href="https://e-nns.org/icann2027/">ICANN 2027</a></p></li>
+<li class="row"><span class="when">2027</span><p>Poster Chair, IEEE CloudCom 2027</p></li>
+<li class="row"><span class="when">2026</span><p>Conference Workshop Chair, BCRA 2026</p></li>
+<li class="row"><span class="when">2026</span><p>Organizer, FinMMEval Lab at CLEF 2026</p></li>
+<li class="row"><span class="when">2025</span><p>Co-organizer, E-SARS workshop at NeurIPS 2025</p></li>
+<li class="row"><span class="when">2025</span><p>Organizer, COLING Workshop on Machine-Generated Content Detection</p></li>
+</ul>
+<h3>Editorial roles</h3>
+<ul class="rows tight">
+<li class="row"><span class="when">2026–present</span><p>Associate Editor, <a href="https://www.sciencedirect.com/journal/blockchain-research-and-applications"><em>Blockchain: Research and Applications</em></a></p></li>
+<li class="row"><span class="when">2024–present</span><p>Associate Editor, <a href="https://link.springer.com/journal/13677"><em>Journal of Cloud Computing</em></a></p></li>
+<li class="row"><span class="when">2024–present</span><p>Associate Editor, <a href="https://www.maxapress.com/ker"><em>The Knowledge Engineering Review</em></a></p></li>
+<li class="row"><span class="when">2024–present</span><p>Area Chair, ACL Rolling Review</p></li>
+</ul>
+<h3>Reviewing</h3>
+<ul class="rows tight">
+<li class="row"><span class="when">Conferences</span><p>NeurIPS, ICML, ICLR, ACL, AAAI, CVPR, ICCV, and ECCV</p></li>
+<li class="row"><span class="when">Journals</span><p>Nature Communications, JMLR, IEEE TSE, ACM TOSEM, IEEE TNNLS, IEEE TBD, ACM TOIS, and IEEE TII</p></li>
+<li class="row"><span class="when">Proposals</span><p>National Science Centre, Poland</p></li>
+</ul>
+</div>
+</section>
 
-* **Agentic and multimodal AI.** I study systems that can perceive, reason, retrieve information, write code, check facts, and make decisions across text, images, and other inputs.
-* **Efficient model adaptation.** I work on ways to steer, update, and unlearn knowledge in large models without expensive full retraining.
-* **Safety, reliability, and trust.** I build benchmarks and methods for hallucination detection, confidence calibration, jailbreak analysis, privacy auditing, and safer deployment.
-
-I have published in venues including ACL, EMNLP, NAACL, AAAI, ICCV, NeurIPS, ICML, ICLR, CVPR, ICSE, and IJCAI. The full list is available on my [Publications](/publications/) page and on [Google Scholar](https://scholar.google.com/citations?hl=en&user=eMC-gQUAAAAJ).
-
-## Students
-
-I co-supervise four PhD students: [Jingwei Mao](https://liu.se/en/employee/jinma63) (RESIST), [Dennis Malmgren](https://liu.se/en/employee/denma43) (WASP), [Hoda Fakhar](https://liu.se/en/employee/hodfa71) (TrustLLM), and [Marcus L&aring;ng](https://liu.se/en/employee/marla48) (TrustLLM). I also work with master thesis students, often together with industry partners.
-
-I am happy to hear from motivated students and collaborators who are interested in trustworthy LLMs, multimodal AI, AI agents, and AI for software engineering. A short email with your CV, research interests, and any relevant papers or projects is the most useful way to start.
-
-## News
-
-* **2026:** 3 papers were accepted to ACL 2026: ***CoQuIR: A Comprehensive Benchmark for Code Quality-aware Information Retrieval***, ***Is Human-like Text Liked by Humans? Multilingual Human Detection and Preference against AI***, and ***SGPVT: Self-generated Proximal Visual Tokens for Mitigating Proximal Collateral Damage in MLLM Unlearning***.
-* **2026:** 1 paper each was accepted to CVPR 2026 (***CodeMMR: Bridging Natural Language, Code, and Image for Unified Retrieval***), ICML 2026 (***Spurious Rewards Paradox: Mechanistically Understanding How RLVR Activates Memorization Shortcuts in LLMs***), ICLR 2026 (***Knowledge Externalization: Reversible Unlearning and Modular Retrieval in Multimodal LLMs***), ICSE 2026 (***LLM4JMH: Studying the Use of LLMs for Generating Java Performance Microbenchmarks***), and ICASSP 2026 (***LongSpeech: A Scalable Benchmark for Transcription, Translation and Understanding in Long Speech***).
-* **2026:** ***Not All Secrets Are Equal: Type-Aware Unlearning for Language Model Secret Removal*** was accepted to ECML 2026. Congratulations to Hoda!
-* **2025:** 5 papers were accepted to ACL 2025: ***VSCBench: Bridging the Gap in Vision-Language Model Safety Calibration***, ***Con Instruction: Universal Jailbreaking of Multimodal LLMs via Non-textual Modalities***, ***HD-NDEs: Neural Differential Equations for Hallucination Detection in LLMs***, ***Shaping the Safety Boundaries: Understanding and Defending against Jailbreaks in LLMs***, and ***Marco-Bench-MIF: On Multilingual Instruction-Following Capability of Large Language Models***.
-* **2025:** 1 paper was accepted to AAAI 2025: ***Internal Activation Revision: Safeguarding Vision-Language Models without Parameter Update***.
-* **2025:** 1 paper was accepted to ICCV 2025: ***SAUCE: Selective Concept Unlearning in Vision-Language Models with Sparse Autoencoders***.
-
-## Service
-
-* **Workshop and conference organization**
-  * Workshop Chair, International Conference on Blockchain Research and Applications (2026, Palermo, Italy)
-  * Organiser, FinMMEval Lab 2026: Multilingual and Multimodal Evaluation of Financial AI Systems (2026, Jena, Germany)
-  * Organiser, NeurIPS Workshop on Embodied and Safe-Assured Robotic Systems (2025, Mexico City, Mexico)
-  * Organiser, COLING Workshop on Machine-Generated Content Detection (2025, Abu Dhabi, UAE)
-
-* **Editorial roles**
-  * Area Chair, ACL ARR (2024-present)
-  * Associate Editor, Journal of Cloud Computing, Advances, Systems and Applications (2024-present)
-  * Associate Editor, Knowledge Engineering Review (2024-present)
-  * Youth Editorial Board, Blockchain: Research and Applications (2025-present)
-
-* **Reviewing**
-  * Grant Expert Reviewer, National Science Centre (NCN), Poland
-  * Conference PC / reviewer: NeurIPS, ACL, ICLR, CVPR, ICCV, AAAI, ECCV, ECML
-  * Journal reviewer: Nature Communications, ACM TOSEM, IEEE TSE, IEEE TNNLS, JMLR, IEEE TBD, IEEE TOIS, IEEE TII
+<section class="wrap sec">
+<h2>Contact</h2>
+<div class="prose">
+<p>I welcome inquiries from students and researchers interested in AI alignment, AI auditing, agentic AI, or embodied AI. Please include your CV, your research interests, and any relevant papers or projects in an email to <strong>jiahui.geng-at-liu.se</strong>.</p>
+</div>
+</section>

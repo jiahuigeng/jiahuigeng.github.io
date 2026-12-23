@@ -1,36 +1,34 @@
 ---
-layout: archive
+layout: site
 title: "Publications"
 permalink: /publications/
-author_profile: true
+description: "Publications by Jiahui Geng on trustworthy language models, multimodal AI, code retrieval, and AI agents."
+lead: "* marks equal contribution."
+redirect_from:
+  - /publication/2024-12-01-aaai-2025-paper
+  - /publication/2025-03-01-mathsf-con-instruction
+  - /publication/2025-03-02-con-instruction
+  - /publication/2025-03-03-vscbench
+  - /publication/2025-03-04-shaping-safety-boundaries
+  - /publication/2025-03-05-hd-ndes
+  - /publication/2025-05-01-marco-bench-mif
+  - /publication/2025-05-02-coquir
+  - /publication/2025-05-03-cammt
+  - /publication/2025-05-04-iccv-2025-paper
 ---
-
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
-{% include base_path %}
-
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+<div class="wrap filters" role="group" aria-label="Filter by topic" hidden>
+<button type="button" value="all" aria-pressed="true">All</button>
+<button type="button" value="safety" aria-pressed="false">Safety and unlearning</button>
+<button type="button" value="factuality" aria-pressed="false">Factuality and reasoning</button>
+<button type="button" value="code" aria-pressed="false">Code retrieval and agents</button>
+<button type="button" value="language" aria-pressed="false">Language and data</button>
+</div>
+{% assign years = site.data.publications | group_by: "year" %}
+{% for y in years %}
+<section class="wrap sec year">
+<h2>{{ y.name }}</h2>
+<ul class="rows">
+{% for p in y.items %}{% include site/pub.html p=p %}{% endfor %}
+</ul>
+</section>
+{% endfor %}
